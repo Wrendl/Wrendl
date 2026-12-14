@@ -12,6 +12,4 @@ the robot orchestrator, the agents on its servers, a shared library and 30+ prod
 
 **Stack:** Python · Flask · Django/DRF · PostgreSQL · Oracle · pandas · Socket.IO · Docker · Nginx · local LLMs (Ollama, Qwen) · pywinauto · Selenium/Playwright
 
-**Now learning:** FastAPI & asyncio · pytest + CI · LLM evals · MCP
-
 📫 [LinkedIn](https://linkedin.com/in/nariman-ganiyev) · Telegram [@wrendl](https://t.me/wrendl)
